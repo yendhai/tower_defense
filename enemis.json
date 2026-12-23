@@ -2,15 +2,23 @@
   {
     "id": "normal",
     "name": "Scout",
-    "category": "Dasar",
+    "category": "Darat",
     "hp": 110,
     "speed": 1.48,
     "armor": 4,
     "shield": 0,
+    "reward": 12,
+    "flying": false,
+    "camo": false,
+    "mechanical": false,
+    "boss": false,
+    "elite": false,
+    "color": "#f1f5f9",
+    "radius": 13,
     "traits": [
-      "Darat"
+      "Musuh standar darat"
     ],
-    "counter": "Semua tower efektif."
+    "counter": "Bisa diserang semua senjata darat/All."
   },
   {
     "id": "fast",
@@ -20,10 +28,18 @@
     "speed": 2.65,
     "armor": 0,
     "shield": 0,
+    "reward": 14,
+    "flying": false,
+    "camo": false,
+    "mechanical": false,
+    "boss": false,
+    "elite": false,
+    "color": "#38bdf8",
+    "radius": 11,
     "traits": [
-      "Sangat Cepat"
+      "Gerak sangat cepat"
     ],
-    "counter": "Gunakan Rapid Striker, Slow (Mud Bog/Freeze), atau Hemorrhage (Blood+Physical)."
+    "counter": "Gunakan Rapid Striker, Slow (Mud Bog / Freeze), atau Bleed (Hemorrhage)."
   },
   {
     "id": "heavy",
@@ -33,54 +49,154 @@
     "speed": 0.86,
     "armor": 26,
     "shield": 0,
+    "reward": 24,
+    "flying": false,
+    "camo": false,
+    "mechanical": false,
+    "boss": false,
+    "elite": false,
+    "color": "#f97316",
+    "radius": 17,
     "traits": [
-      "HP Besar",
-      "Armor"
+      "HP tinggi",
+      "Armor 26"
     ],
-    "counter": "Gunakan Heavy Colossus, Armor Shred (Molten Armor), atau True Damage."
+    "counter": "Gunakan Heavy Colossus, Molten Armor, atau reaksi bonus HP > 300."
+  },
+  {
+    "id": "tanker",
+    "name": "Tanker",
+    "category": "HP Raksasa",
+    "hp": 760,
+    "speed": 0.58,
+    "armor": 0,
+    "shield": 0,
+    "reward": 38,
+    "flying": false,
+    "camo": false,
+    "mechanical": false,
+    "boss": false,
+    "elite": false,
+    "color": "#d97706",
+    "radius": 19,
+    "traits": [
+      "HP sangat tinggi (760+)",
+      "Kecepatan lambat",
+      "Tanpa Shield & Armor"
+    ],
+    "counter": "Gunakan reaksi penghancur HP tinggi (+30% DMG ke HP > 300 seperti Thermal Shock/Shatter/Supernova) atau Bleed berbasis % Max HP (Blood)."
+  },
+  {
+    "id": "goldbearer",
+    "name": "Goldbearer",
+    "category": "Bonus Koin",
+    "hp": 195,
+    "speed": 1.85,
+    "armor": 0,
+    "shield": 0,
+    "reward": 75,
+    "flying": false,
+    "camo": false,
+    "mechanical": false,
+    "boss": false,
+    "elite": false,
+    "color": "#facc15",
+    "radius": 13,
+    "traits": [
+      "Kecepatan tinggi",
+      "HP menengah",
+      "Bonus +75 Koin saat kalah!"
+    ],
+    "counter": "Hentikan dengan Freeze/Root/Slow lalu habisi cepat dengan Rapid Striker atau Crossbeam untuk panen koin."
   },
   {
     "id": "flying",
     "name": "Sky Wraith",
-    "category": "Udara",
+    "category": "✈️ Terbang (Air)",
     "hp": 135,
     "speed": 1.82,
     "armor": 8,
     "shield": 35,
+    "reward": 18,
+    "flying": true,
+    "camo": false,
+    "mechanical": false,
+    "boss": false,
+    "elite": false,
+    "color": "#a5f3fc",
+    "radius": 13,
     "traits": [
-      "✈️ Flying (Kebal Tower Darat)",
-      "🛡️ Shield"
+      "Terbang (diabaikan senjata darat)",
+      "Shield 35"
     ],
-    "counter": "Hanya bisa diserang tower Anti-Air (Marksman, Rapid, Chain, Piercer, Line, Support) atau jatuhkan ke darat dengan reaksi Grounded / Meteor Impact."
+    "counter": "WAJIB senjata Air/Anti-Air (Skyforge, Marksman, Rapid, Whirlblade, Tendril, Resonator, Crossbeam) atau jatuhkan dengan Grounded."
+  },
+  {
+    "id": "dreadnought",
+    "name": "Dreadnought",
+    "category": "✈️ Terbang HP Tinggi",
+    "hp": 560,
+    "speed": 0.68,
+    "armor": 0,
+    "shield": 0,
+    "reward": 48,
+    "flying": true,
+    "camo": false,
+    "mechanical": false,
+    "boss": false,
+    "elite": true,
+    "color": "#0284c7",
+    "radius": 19,
+    "traits": [
+      "Tipe Terbang (Air)",
+      "HP sangat tinggi (di bawah Tanker)",
+      "Tanpa Shield & Armor"
+    ],
+    "counter": "Gunakan Skyforge (drone pengejar Air), Crossbeam, Tendril, atau reaksi bonus HP > 300 & Grounded."
   },
   {
     "id": "sky_fortress",
     "name": "Sky Fortress",
-    "category": "Udara Elite",
+    "category": "✈️ Terbang Elite",
     "hp": 420,
     "speed": 1.05,
     "armor": 38,
     "shield": 190,
+    "reward": 55,
+    "flying": true,
+    "camo": false,
+    "mechanical": true,
+    "boss": false,
+    "elite": true,
+    "color": "#7dd3fc",
+    "radius": 18,
     "traits": [
-      "✈️ Flying",
-      "⚙️ Mechanical",
-      "🛡️ Shield",
-      "Armor Tinggi"
+      "Terbang",
+      "Mechanical",
+      "Armor 38 & Shield 190"
     ],
-    "counter": "Wajib Anti-Air + jatuhkan dengan Grounded/Meteor Impact, lalu hancurkan Shield dengan Overload atau Short Circuit."
+    "counter": "Kombinasi Skyforge/Anti-Air + Short Circuit (Metal+Thunder) atau Meteor Impact (Earth+Gravity)."
   },
   {
     "id": "armored",
     "name": "Ironclad",
-    "category": "Armor",
+    "category": "Berzirah",
     "hp": 250,
     "speed": 1.1,
     "armor": 58,
     "shield": 0,
+    "reward": 22,
+    "flying": false,
+    "camo": false,
+    "mechanical": false,
+    "boss": false,
+    "elite": false,
+    "color": "#94a3b8",
+    "radius": 15,
     "traits": [
-      "⚙️ Armor Sangat Tinggi"
+      "Armor 58 (meredam damage basic)"
     ],
-    "counter": "Damage biasa berkurang drastis. Gunakan Heavy Colossus, Molten Armor, Superconduct, atau True Damage."
+    "counter": "Gunakan Heavy Colossus, Crossbeam, Molten Armor, atau True Damage (Void/Soul)."
   },
   {
     "id": "shielded",
@@ -90,10 +206,18 @@
     "speed": 1.32,
     "armor": 10,
     "shield": 185,
+    "reward": 22,
+    "flying": false,
+    "camo": false,
+    "mechanical": false,
+    "boss": false,
+    "elite": false,
+    "color": "#60a5fa",
+    "radius": 14,
     "traits": [
-      "🛡️ Shield Tebal"
+      "Shield 185 menyerap damage awal"
     ],
-    "counter": "Hancurkan Shield instan dengan Overload (Fire+Thunder), Eclipse, EMP Meltdown, atau serang cepat dengan Rapid Striker."
+    "counter": "Hancurkan instan dengan Overload (Fire+Thunder), Ion Storm, atau EMP."
   },
   {
     "id": "aegis_titan",
@@ -103,39 +227,154 @@
     "speed": 0.92,
     "armor": 32,
     "shield": 380,
+    "shieldRegen": 22,
+    "reward": 60,
+    "flying": false,
+    "camo": false,
+    "mechanical": false,
+    "boss": false,
+    "elite": true,
+    "color": "#3b82f6",
+    "radius": 19,
     "traits": [
-      "🛡️ Shield Beregenerasi",
-      "Armor"
+      "Shield 380 + Regen Shield 22/dtk",
+      "Armor 32"
     ],
-    "counter": "Shield terus pulih tiap detik! Gunakan Overload, Eclipse, Anti-Heal (Toxic Thorns), atau Silence (Exorcism/EMP)."
+    "counter": "Gunakan Anti-Heal / Silence (Blackflame, Exorcism, Nullify) + Overload."
   },
   {
     "id": "camo",
     "name": "Phantom",
-    "category": "Siluman",
+    "category": "👻 Kamuflase (Camo)",
     "hp": 125,
     "speed": 1.92,
     "armor": 0,
     "shield": 30,
+    "reward": 20,
+    "flying": false,
+    "camo": true,
+    "mechanical": false,
+    "boss": false,
+    "elite": false,
+    "color": "#c084fc",
+    "radius": 12,
     "traits": [
-      "👻 Camo / Tak Terlihat"
+      "Tak terlihat (tidak bisa dibidik senjata biasa)",
+      "Cepat"
     ],
-    "counter": "Tidak bisa ditarget tower biasa! Gunakan tower Deteksi Camo (Trapper, Aura Totem, Line Emitter, Support Beacon) atau buka dengan reaksi Prism Flare / Scalding Steam / Sonic Shatter."
+    "counter": "WAJIB senjata Deteksi Camo (Seeder, Whirlblade, Tendril, Trapper, Aura Totem, Support Beacon, Line Emitter, Crossbeam) atau reaksi De-Camo."
   },
   {
     "id": "phantom_blade",
     "name": "Phantom Assassin",
-    "category": "Siluman Elite",
+    "category": "👻 Kamuflase Elite",
     "hp": 220,
     "speed": 2.35,
     "armor": 10,
     "shield": 85,
+    "reward": 48,
+    "flying": false,
+    "camo": true,
+    "mechanical": false,
+    "boss": false,
+    "elite": true,
+    "color": "#e879f9",
+    "radius": 14,
     "traits": [
-      "👻 Camo",
-      "Sangat Cepat",
-      "🛡️ Shield"
+      "Camo",
+      "Sangat cepat",
+      "Shield 85"
     ],
-    "counter": "Wajib Deteksi Camo / Prism Flare + Root/Freeze agar tidak lolos cepat."
+    "counter": "Pasang Seeder / Whirlblade / Tendril / Support Beacon + Prism Flare."
+  },
+  {
+    "id": "evasive",
+    "name": "Evasive",
+    "category": "💨 Penghindar",
+    "hp": 165,
+    "speed": 1.65,
+    "armor": 4,
+    "shield": 0,
+    "evasionChance": 0.3,
+    "reward": 26,
+    "flying": false,
+    "camo": false,
+    "mechanical": false,
+    "boss": false,
+    "elite": false,
+    "color": "#2dd4bf",
+    "radius": 13,
+    "traits": [
+      "Pasif: 30% peluang menghindari serangan basic (DODGE)"
+    ],
+    "counter": "Lucuti pasifnya dengan reaksi Silence/Nullify (Exorcism, Dead Silence, Spirit Jolt, EMP, Nullify) atau hantam dengan reaksi elemen!"
+  },
+  {
+    "id": "provoker",
+    "name": "Provoker",
+    "category": "🛡️ Pemancing (Taunt)",
+    "hp": 240,
+    "speed": 1.08,
+    "armor": 12,
+    "shield": 0,
+    "provoker": true,
+    "reward": 28,
+    "flying": false,
+    "camo": false,
+    "mechanical": false,
+    "boss": false,
+    "elite": false,
+    "color": "#fb7185",
+    "radius": 15,
+    "traits": [
+      "Pasif Taunt: selama masuk jangkauan, senjata WAJIB menarget Provoker hingga tumbang",
+      "Stats menengah"
+    ],
+    "counter": "Gunakan senjata AoE (Area Mortar, Resonator, Tendril, Crossbeam) atau bungkam pasifnya dengan Silence/Nullify."
+  },
+  {
+    "id": "temporal",
+    "name": "Temporal",
+    "category": "⏳ Pengulang Waktu",
+    "hp": 225,
+    "speed": 1.22,
+    "armor": 8,
+    "shield": 0,
+    "temporalRewind": 3.5,
+    "reward": 32,
+    "flying": false,
+    "camo": false,
+    "mechanical": false,
+    "boss": false,
+    "elite": false,
+    "color": "#0ea5e9",
+    "radius": 15,
+    "traits": [
+      "Pasif Rewind: saat mati pertama kali, mundur 3.5 petak ke belakang dengan HP 50%"
+    ],
+    "counter": "Bungkam pasifnya sebelum mati dengan Silence/Nullify, atau biarkan mundur ke zona ranjau Seeder/Trapper."
+  },
+  {
+    "id": "revenant",
+    "name": "Revenant",
+    "category": "💀 Kebangkitan",
+    "hp": 340,
+    "speed": 1.02,
+    "armor": 10,
+    "shield": 0,
+    "revenantRevive": true,
+    "reward": 36,
+    "flying": false,
+    "camo": false,
+    "mechanical": false,
+    "boss": false,
+    "elite": false,
+    "color": "#a855f7",
+    "radius": 16,
+    "traits": [
+      "Pasif Bangkit: saat mati pertama kali, hidup kembali dengan HP 100% penuh namun TIDAK BERGERAK"
+    ],
+    "counter": "Bungkam pasifnya dengan Silence/Nullify sebelum mati, atau manfaatkan tubuh diamnya sebagai pemicu reaksi AoE & Bleed % Max HP."
   },
   {
     "id": "regenerator",
@@ -145,10 +384,19 @@
     "speed": 1.15,
     "armor": 12,
     "shield": 0,
+    "regenPerSec": 22,
+    "reward": 24,
+    "flying": false,
+    "camo": false,
+    "mechanical": false,
+    "boss": false,
+    "elite": false,
+    "color": "#4ade80",
+    "radius": 15,
     "traits": [
-      "💚 Regenerasi HP"
+      "Regen HP 22/dtk"
     ],
-    "counter": "Hentikan regenerasi dengan Toxic Thorns (Anti-Heal) atau balikkan menjadi damage dengan Blight (Dark+Poison)."
+    "counter": "Gunakan Anti-Heal (Blackflame, Boiling Blood, Toxic Blight)."
   },
   {
     "id": "healer",
@@ -158,11 +406,21 @@
     "speed": 1.25,
     "armor": 10,
     "shield": 70,
+    "healInterval": 2.5,
+    "healAmount": 45,
+    "healRadius": 2.5,
+    "reward": 28,
+    "flying": false,
+    "camo": false,
+    "mechanical": false,
+    "boss": false,
+    "elite": false,
+    "color": "#86efac",
+    "radius": 14,
     "traits": [
-      "💚 Heal Area",
-      "Speed Buff"
+      "Menyembuhkan & mempercepat musuh sekitar"
     ],
-    "counter": "Bungkam dengan Silence (Exorcism/EMP), hapus buff dengan Eclipse, atau gunakan Blight (Reverse Heal)."
+    "counter": "Bungkam dengan Silence (Exorcism, Dead Silence) atau Reverse Heal."
   },
   {
     "id": "splitter",
@@ -172,10 +430,41 @@
     "speed": 1.2,
     "armor": 6,
     "shield": 0,
+    "splitCount": 2,
+    "splitType": "minion",
+    "reward": 20,
+    "flying": false,
+    "camo": false,
+    "mechanical": false,
+    "boss": false,
+    "elite": false,
+    "color": "#a3e635",
+    "radius": 15,
     "traits": [
-      "🧬 Membelah jadi 2 Spawnling saat mati"
+      "Membelah jadi 2 Spawnling saat mati"
     ],
-    "counter": "Bungkam dengan Silence (Exorcism/Nullify) sebelum mati agar tidak membelah, atau sapu dengan Area Mortar."
+    "counter": "Bungkam pasifnya dengan Silence (Grave Grasp / Exorcism) atau sapu dengan Tendril/Area Mortar."
+  },
+  {
+    "id": "minion",
+    "name": "Spawnling",
+    "category": "Swarm",
+    "hp": 56,
+    "speed": 2.1,
+    "armor": 0,
+    "shield": 0,
+    "reward": 6,
+    "flying": false,
+    "camo": false,
+    "mechanical": false,
+    "boss": false,
+    "elite": false,
+    "color": "#bef264",
+    "radius": 9,
+    "traits": [
+      "Kecil & cepat (muncul dari Splitter/Necrolord)"
+    ],
+    "counter": "Sapu cepat dengan Aura Totem, Seeder, Area Mortar, atau Tendril."
   },
   {
     "id": "summoner",
@@ -185,40 +474,67 @@
     "speed": 1.02,
     "armor": 14,
     "shield": 90,
+    "summonInterval": 4.2,
+    "summonType": "minion",
+    "reward": 32,
+    "flying": false,
+    "camo": false,
+    "mechanical": false,
+    "boss": false,
+    "elite": false,
+    "color": "#d946ef",
+    "radius": 16,
     "traits": [
-      "🔮 Memanggil Minion berkala"
+      "Memanggil Spawnling berkala",
+      "Shield 90"
     ],
-    "counter": "Prioritaskan Silence (Exorcism/EMP) atau burst cepat sebelum membanjiri jalur."
+    "counter": "Bungkam skill-nya dengan Silence / EMP atau fokus burst."
   },
   {
     "id": "mechanical",
     "name": "Automaton",
-    "category": "Mekanis",
+    "category": "Mekanik",
     "hp": 330,
     "speed": 1.15,
     "armor": 46,
     "shield": 110,
+    "reward": 28,
+    "flying": false,
+    "camo": false,
+    "mechanical": true,
+    "boss": false,
+    "elite": false,
+    "color": "#cbd5e1",
+    "radius": 16,
     "traits": [
-      "⚙️ Mechanical",
-      "Armor",
-      "🛡️ Shield"
+      "Mechanical",
+      "Armor 46 & Shield 110"
     ],
-    "counter": "Sangat lemah terhadap Short Circuit (Metal+Thunder) dan EMP Meltdown (Metal+Plasma)."
+    "counter": "Sangat lemah terhadap Short Circuit (Metal+Thunder) & EMP."
   },
   {
     "id": "elemental_lord",
     "name": "Elemental Archon",
-    "category": "Afinitas Elemen",
+    "category": "⚡ Kebal Elemen",
     "hp": 620,
     "speed": 1.3,
     "armor": 36,
     "shield": 240,
+    "regenPerSec": 12,
+    "alwaysAffinity": true,
+    "reward": 75,
+    "flying": false,
+    "camo": false,
+    "mechanical": false,
+    "boss": false,
+    "elite": true,
+    "color": "#f472b6",
+    "radius": 18,
     "traits": [
-      "⚡ Selalu Kebal 1 Elemen",
-      "💚 Regen",
-      "🛡️ Shield"
+      "Selalu punya Afinitas Elemen (KEBAL 100% elemen sejenis)",
+      "Shield 240 & Regen"
     ],
-    "counter": "Perhatikan ikon elemen di samping tubuhnya—ia KEBAL 100% dari elemen yang sama! Serang dengan elemen lain atau lucuti dengan Nullify (Arcane+Void)."
+    "counter": "Serang dengan elemen berbeda atau lucuti kekebalannya dengan Nullify (Arcane+Void)."
   },
   {
     "id": "elite",
@@ -228,28 +544,45 @@
     "speed": 1.25,
     "armor": 38,
     "shield": 240,
+    "regenPerSec": 14,
+    "reward": 65,
+    "flying": false,
+    "camo": false,
+    "mechanical": false,
+    "boss": false,
+    "elite": true,
+    "color": "#fbbf24",
+    "radius": 18,
     "traits": [
-      "⭐ Elite",
-      "Armor",
-      "🛡️ Shield",
-      "💚 Regen"
+      "HP tinggi",
+      "Armor 38, Shield 240, Regen 14/dtk"
     ],
-    "counter": "Kombinasikan Armor Shred, Anti-Heal, dan Burst reaksi (Thermal Shock / Shatter / Supernova)."
+    "counter": "Gunakan reaksi bonus HP > 300, Bleed % Max HP, & Marked Target."
   },
   {
     "id": "boss",
     "name": "Overlord",
-    "category": "BOSS",
+    "category": "👑 BOSS",
     "hp": 3200,
     "speed": 0.74,
     "armor": 52,
     "shield": 720,
+    "regenPerSec": 24,
+    "shieldRegen": 18,
+    "alwaysAffinity": true,
+    "reward": 280,
+    "flying": false,
+    "camo": false,
+    "mechanical": false,
+    "boss": true,
+    "elite": true,
+    "color": "#ef4444",
+    "radius": 23,
     "traits": [
-      "👑 BOSS",
-      "⚡ Kebal 1 Elemen",
-      "🛡️ Shield Regen",
-      "Kebal Pushback"
+      "HP 3200+, Armor 52, Shield 720 + Regen",
+      "Kebal 1 elemen acak",
+      "Mengurangi 5 nyawa jika lolos"
     ],
-    "counter": "Kebal Pushback & CC berat dikurangi. Gunakan Annihilation (Light+Void), Nullify, Armor Shred, dan combo multi-elemen!"
+    "counter": "Padukan Nullify, Anti-Heal, Marked Target, reaksi % Max HP (Annihilation/Oblivion), Bleed % Max HP, & Crossbeam."
   }
 ]
