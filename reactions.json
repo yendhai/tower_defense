@@ -58,7 +58,9 @@
     "color": "#fb7185",
     "name": "Thermal Shock",
     "role": "Burst / Boss Killer",
-    "effect": "Mencairkan Freeze menjadi burst damage berlipat ganda (sangat kuat untuk mini-boss)."
+    "effect": "Mencairkan Freeze menjadi burst damage berlipat ganda (sangat kuat untuk mini-boss). Memberi +30% bonus damage ke musuh ber-HP > 300.",
+    "highHpThreshold": 300,
+    "highHpBonus": 0.3
   },
   "fire+metal": {
     "priority": 2,
@@ -160,14 +162,16 @@
   "fire+space": {
     "name": "Rift Flare",
     "role": "Burst / AoE",
-    "effect": "Celah ruang menyemburkan api langsung di beberapa titik jalur sekaligus.",
+    "effect": "Celah ruang menyemburkan api langsung di beberapa titik jalur sekaligus. Memberi +30% bonus damage ke musuh ber-HP > 300.",
     "priority": 3,
     "icd": 3.5,
     "type": "supernova",
     "dmgMult": 2.35,
     "armorShred": 15,
     "radius": 1.9,
-    "color": "#ef4444"
+    "color": "#ef4444",
+    "highHpThreshold": 300,
+    "highHpBonus": 0.3
   },
   "fire+soul": {
     "name": "Soulfire",
@@ -184,26 +188,30 @@
   "fire+physical": {
     "name": "Cauterize Strike",
     "role": "Burst / Anti-Heal",
-    "effect": "Serangan fisik membara yang menembus sebagian Armor dan menghentikan Heal.",
+    "effect": "Serangan fisik membara yang menembus sebagian Armor dan menghentikan Heal. Memberi +30% bonus damage ke musuh ber-HP > 300.",
     "priority": 3,
     "icd": 4.5,
     "type": "zone_antiheal",
     "dmgPerSec": 34,
     "radius": 1.6,
     "duration": 5.5,
-    "color": "#ef4444"
+    "color": "#ef4444",
+    "highHpThreshold": 300,
+    "highHpBonus": 0.3
   },
   "arcane+fire": {
     "name": "Arcane Inferno",
     "role": "Burst / AoE",
-    "effect": "Ledakan api sihir beradius lebih luas dengan penguatan damage 35%.",
+    "effect": "Ledakan api sihir beradius lebih luas dengan penguatan damage 35%. Memberi +30% bonus damage ke musuh ber-HP > 300.",
     "priority": 3,
     "icd": 3.5,
     "type": "supernova",
     "dmgMult": 2.35,
     "armorShred": 15,
     "radius": 1.9,
-    "color": "#ef4444"
+    "color": "#ef4444",
+    "highHpThreshold": 300,
+    "highHpBonus": 0.3
   },
   "fire+sound": {
     "name": "Pyro Blast",
@@ -226,31 +234,37 @@
     "color": "#fbbf24",
     "name": "Supernova",
     "role": "Burst / Armor Shred",
-    "effect": "Ledakan panas ekstrem berskala besar yang memangkas Armor musuh secara drastis."
+    "effect": "Ledakan panas ekstrem berskala besar yang memangkas Armor musuh secara drastis. Memberi +30% bonus damage ke musuh ber-HP > 300.",
+    "highHpThreshold": 300,
+    "highHpBonus": 0.3
   },
   "fire+void": {
     "name": "Ashen Erasure",
     "role": "True DMG / Shred",
-    "effect": "Menghanguskan musuh menjadi abu dengan True Damage dan memangkas Max Shield.",
+    "effect": "Menghanguskan musuh menjadi abu dengan True Damage dan memangkas Max Shield. Memberi +30% bonus damage ke musuh ber-HP > 300.",
     "priority": 3,
     "icd": 4,
     "type": "shield_break_stun",
     "dmgMult": 2.05,
     "radius": 1.7,
     "stun": 1,
-    "color": "#ef4444"
+    "color": "#ef4444",
+    "highHpThreshold": 300,
+    "highHpBonus": 0.3
   },
   "blood+fire": {
     "name": "Boiling Blood",
     "role": "Burst / Anti-Heal",
-    "effect": "Mendidihkan darah musuh untuk burst damage besar dan memblokir regenerasi HP.",
+    "effect": "Mendidihkan darah musuh untuk burst damage besar dan memblokir regenerasi HP. +30% bonus damage ke musuh ber-HP > 300.",
     "priority": 3,
     "icd": 4.5,
     "type": "zone_antiheal",
     "dmgPerSec": 34,
     "radius": 1.6,
     "duration": 5.5,
-    "color": "#ef4444"
+    "color": "#ef4444",
+    "highHpThreshold": 300,
+    "highHpBonus": 0.3
   },
   "fire+radiation": {
     "priority": 3,
@@ -496,13 +510,15 @@
   "blood+water": {
     "name": "Crimson Flood",
     "role": "DoT / Slow",
-    "effect": "Banjir darah memperlambat musuh di jalur sambil menerapkan Bleed area.",
+    "effect": "Banjir darah memperlambat musuh di jalur sambil menerapkan Bleed area. Pendarahan berskala % Max HP (sangat kuat melawan musuh berdarah tinggi seperti Tanker, Dreadnought & Revenant).",
     "priority": 3,
     "icd": 4.8,
     "type": "bleed_on_move",
     "duration": 6,
     "dmgPerTile": 43,
-    "color": "#3b82f6"
+    "color": "#3b82f6",
+    "bleedMaxHpPct": 0.032,
+    "bleedStaticMaxHpPct": 0.025
   },
   "radiation+water": {
     "name": "Heavy Water",
@@ -639,7 +655,9 @@
     "color": "#a78bfa",
     "name": "Meteor Impact",
     "role": "Hard CC / Anti-Air",
-    "effect": "Membanting musuh di area (termasuk Flying), memicu Stun besar dan menghancurkan Armor."
+    "effect": "Membanting musuh di area (termasuk Flying), memicu Stun besar dan menghancurkan Armor. Memberi +30% bonus damage ke musuh ber-HP > 300.",
+    "highHpThreshold": 300,
+    "highHpBonus": 0.3
   },
   "earth+time": {
     "name": "Fossilize",
@@ -665,7 +683,7 @@
   "earth+soul": {
     "name": "Grave Grasp",
     "role": "Hard CC / Anti-Split",
-    "effect": "Tangan roh dari tanah mengikat musuh (Root) dan mencegah kemampuan Splitter.",
+    "effect": "Tangan roh dari tanah mengikat musuh (Root) dan mencegah kemampuan Splitter (melucuti pasif Evasive, Provoker, Temporal & Revenant).",
     "priority": 3,
     "icd": 5.5,
     "type": "silence_burst",
@@ -739,13 +757,15 @@
   "blood+earth": {
     "name": "Crimson Quake",
     "role": "DoT / Slow",
-    "effect": "Guncangan tanah berdarah memperlambat musuh darat dan memicu pendarahan.",
+    "effect": "Guncangan tanah berdarah memperlambat musuh darat dan memicu pendarahan. Pendarahan berskala % Max HP (sangat kuat melawan musuh berdarah tinggi seperti Tanker, Dreadnought & Revenant).",
     "priority": 3,
     "icd": 4.8,
     "type": "bleed_on_move",
     "duration": 6,
     "dmgPerTile": 43,
-    "color": "#b45309"
+    "color": "#b45309",
+    "bleedMaxHpPct": 0.032,
+    "bleedStaticMaxHpPct": 0.025
   },
   "earth+radiation": {
     "name": "Uranium Vein",
@@ -961,13 +981,15 @@
   "blood+wind": {
     "name": "Scarlet Tempest",
     "role": "DoT / Spread",
-    "effect": "Angin menyebarkan status Bleed ke seluruh musuh dalam radius luas.",
+    "effect": "Angin menyebarkan status Bleed ke seluruh musuh dalam radius luas. Pendarahan berskala % Max HP (sangat kuat melawan musuh berdarah tinggi seperti Tanker, Dreadnought & Revenant).",
     "priority": 3,
     "icd": 4.8,
     "type": "bleed_on_move",
     "duration": 6,
     "dmgPerTile": 43,
-    "color": "#14b8a6"
+    "color": "#14b8a6",
+    "bleedMaxHpPct": 0.032,
+    "bleedStaticMaxHpPct": 0.025
   },
   "radiation+wind": {
     "name": "Fallout Drift",
@@ -1110,7 +1132,7 @@
   "soul+thunder": {
     "name": "Spirit Jolt",
     "role": "Silence / Chain",
-    "effect": "Sengatan roh memantul ke 3 target dan membungkam skill pasif mereka.",
+    "effect": "Sengatan roh memantul ke 3 target dan membungkam skill pasif mereka (melucuti pasif Evasive, Provoker, Temporal & Revenant).",
     "priority": 3,
     "icd": 5.5,
     "type": "silence_burst",
@@ -1121,7 +1143,7 @@
   "physical+thunder": {
     "name": "Thunder Strike",
     "role": "Burst / Armor Shred",
-    "effect": "Sambaran fisik-petir dengan bonus Critical dan retakan Armor.",
+    "effect": "Sambaran fisik-petir dengan bonus Critical dan retakan Armor. Memberi +30% bonus damage ke musuh ber-HP > 300.",
     "priority": 3,
     "icd": 4,
     "type": "phys_shred_aoe",
@@ -1129,7 +1151,9 @@
     "armorShred": 37,
     "radius": 1.8,
     "duration": 6.5,
-    "color": "#eab308"
+    "color": "#eab308",
+    "highHpThreshold": 300,
+    "highHpBonus": 0.3
   },
   "arcane+thunder": {
     "priority": 3,
@@ -1183,13 +1207,15 @@
   "blood+thunder": {
     "name": "Shock Bleed",
     "role": "DoT / Burst",
-    "effect": "Sengatan listrik memperparah pendarahan, memicu burst damage pada musuh yang sedang Bleed.",
+    "effect": "Sengatan listrik memperparah pendarahan, memicu burst damage pada musuh yang sedang Bleed. Pendarahan berskala % Max HP (sangat kuat melawan musuh berdarah tinggi seperti Tanker, Dreadnought & Revenant).",
     "priority": 3,
     "icd": 4.8,
     "type": "bleed_on_move",
     "duration": 6,
     "dmgPerTile": 43,
-    "color": "#eab308"
+    "color": "#eab308",
+    "bleedMaxHpPct": 0.032,
+    "bleedStaticMaxHpPct": 0.025
   },
   "radiation+thunder": {
     "name": "Gamma Arc",
@@ -1307,7 +1333,7 @@
   "ice+soul": {
     "name": "Frost Wail",
     "role": "Soft CC / Silence",
-    "effect": "Hawa dingin roh memperlambat musuh dan membungkam kemampuan Healer/Summoner.",
+    "effect": "Hawa dingin roh memperlambat musuh dan membungkam kemampuan Healer/Summoner (melucuti pasif Evasive, Provoker, Temporal & Revenant).",
     "priority": 3,
     "icd": 5.5,
     "type": "silence_burst",
@@ -1324,7 +1350,9 @@
     "color": "#e0f2fe",
     "name": "Shatter",
     "role": "Burst / Boss Killer",
-    "effect": "Memecahkan musuh yang sedang Freeze dengan burst damage fisik sangat tinggi."
+    "effect": "Memecahkan musuh yang sedang Freeze dengan burst damage fisik sangat tinggi. Memberi +30% bonus damage ke musuh ber-HP > 300.",
+    "highHpThreshold": 300,
+    "highHpBonus": 0.3
   },
   "arcane+ice": {
     "name": "Arcane Frost",
@@ -1354,14 +1382,16 @@
   "ice+plasma": {
     "name": "Sublimation Blast",
     "role": "Burst / AoE",
-    "effect": "Perubahan wujud instan es-plasma memicu ledakan uap super panas berskala besar.",
+    "effect": "Perubahan wujud instan es-plasma memicu ledakan uap super panas berskala besar. Memberi +30% bonus damage ke musuh ber-HP > 300.",
     "priority": 3,
     "icd": 3.5,
     "type": "supernova",
     "dmgMult": 2.35,
     "armorShred": 15,
     "radius": 1.9,
-    "color": "#38bdf8"
+    "color": "#38bdf8",
+    "highHpThreshold": 300,
+    "highHpBonus": 0.3
   },
   "ice+void": {
     "name": "Absolute Zero",
@@ -1376,12 +1406,14 @@
   "blood+ice": {
     "name": "Frozen Vein",
     "role": "Hard CC / DoT",
-    "effect": "Membekukan aliran darah; memicu Freeze singkat diikuti Bleed saat es mencair.",
+    "effect": "Membekukan aliran darah; memicu Freeze singkat diikuti Bleed saat es mencair. +30% bonus damage ke musuh ber-HP > 300.",
     "priority": 3,
     "icd": 6,
     "type": "freeze",
     "duration": 2,
-    "color": "#38bdf8"
+    "color": "#38bdf8",
+    "highHpThreshold": 300,
+    "highHpBonus": 0.3
   },
   "ice+radiation": {
     "name": "Nuclear Winter",
@@ -1499,7 +1531,7 @@
   "metal+soul": {
     "name": "Soul Cage",
     "role": "Hard CC / Silence",
-    "effect": "Sangkar roh mengunci pergerakan musuh (Root) dan mencegah Splitter/Summoner.",
+    "effect": "Sangkar roh mengunci pergerakan musuh (Root) dan mencegah Splitter/Summoner (melucuti pasif Evasive, Provoker, Temporal & Revenant).",
     "priority": 3,
     "icd": 5.5,
     "type": "silence_burst",
@@ -1510,7 +1542,7 @@
   "metal+physical": {
     "name": "Armor Breaker",
     "role": "Burst / Armor Shred",
-    "effect": "Hantaman logam keras yang meretakkan 45% Armor dan menembus pertahanan Heavy.",
+    "effect": "Hantaman logam keras yang meretakkan 45% Armor dan menembus pertahanan Heavy. Memberi +30% bonus damage ke musuh ber-HP > 300.",
     "priority": 3,
     "icd": 4,
     "type": "phys_shred_aoe",
@@ -1518,7 +1550,9 @@
     "armorShred": 37,
     "radius": 1.8,
     "duration": 6.5,
-    "color": "#94a3b8"
+    "color": "#94a3b8",
+    "highHpThreshold": 300,
+    "highHpBonus": 0.3
   },
   "arcane+metal": {
     "name": "Runic Alloy",
@@ -1552,7 +1586,9 @@
     "color": "#fde68a",
     "name": "EMP Meltdown",
     "role": "Hard CC / Silence",
-    "effect": "Mematikan perisai & kemampuan khusus musuh serta memicu Stun area (ekstra pada Mechanical)."
+    "effect": "Mematikan perisai & kemampuan khusus musuh serta memicu Stun area (ekstra pada Mechanical). Memberi +30% bonus damage ke musuh ber-HP > 300 (melucuti pasif Evasive, Provoker, Temporal & Revenant).",
+    "highHpThreshold": 300,
+    "highHpBonus": 0.3
   },
   "metal+void": {
     "name": "Disintegrate",
@@ -1569,7 +1605,7 @@
   "blood+metal": {
     "name": "Iron Maiden",
     "role": "Hard CC / DoT",
-    "effect": "Jebakan logam berdarah mengikat target (Root) dan memberi Bleed berat.",
+    "effect": "Jebakan logam berdarah mengikat target (Root) dan memberi Bleed berat. +30% bonus damage ke musuh ber-HP > 300.",
     "priority": 3,
     "icd": 5.5,
     "type": "root_slow",
@@ -1577,7 +1613,9 @@
     "slow": 0.35,
     "radius": 1.6,
     "duration": 4.5,
-    "color": "#94a3b8"
+    "color": "#94a3b8",
+    "highHpThreshold": 300,
+    "highHpBonus": 0.3
   },
   "metal+radiation": {
     "name": "Depleted Core",
@@ -1753,14 +1791,16 @@
   "blood+plant": {
     "name": "Blood Thorn",
     "role": "DoT / Anti-Heal",
-    "effect": "Duri penghisap darah memberi Bleed berat dan memblokir regenerasi HP.",
+    "effect": "Duri penghisap darah memberi Bleed berat dan memblokir regenerasi HP. +30% bonus damage ke musuh ber-HP > 300.",
     "priority": 3,
     "icd": 4.5,
     "type": "zone_antiheal",
     "dmgPerSec": 34,
     "radius": 1.6,
     "duration": 5.5,
-    "color": "#22c55e"
+    "color": "#22c55e",
+    "highHpThreshold": 300,
+    "highHpBonus": 0.3
   },
   "plant+radiation": {
     "priority": 3,
@@ -1846,7 +1886,7 @@
   "poison+soul": {
     "name": "Soul Rot",
     "role": "DoT / Silence",
-    "effect": "Racun jiwa mengikis HP menembus Shield dan membungkam skill musuh.",
+    "effect": "Racun jiwa mengikis HP menembus Shield dan membungkam skill musuh (melucuti pasif Evasive, Provoker, Temporal & Revenant).",
     "priority": 3,
     "icd": 5.5,
     "type": "silence_burst",
@@ -2011,7 +2051,7 @@
   "crystal+physical": {
     "name": "Diamond Edge",
     "role": "Burst / Armor Shred",
-    "effect": "Serangan fisik berlapis kristal menembus 50% Armor untuk burst tinggi.",
+    "effect": "Serangan fisik berlapis kristal menembus 50% Armor untuk burst tinggi. Memberi +30% bonus damage ke musuh ber-HP > 300.",
     "priority": 3,
     "icd": 4,
     "type": "phys_shred_aoe",
@@ -2019,7 +2059,9 @@
     "armorShred": 37,
     "radius": 1.8,
     "duration": 6.5,
-    "color": "#06b6d4"
+    "color": "#06b6d4",
+    "highHpThreshold": 300,
+    "highHpBonus": 0.3
   },
   "arcane+crystal": {
     "name": "Mana Crystal",
@@ -2073,13 +2115,15 @@
   "blood+crystal": {
     "name": "Crimson Shard",
     "role": "DoT / Crit",
-    "effect": "Kristal darah menandai musuh untuk bonus Critical dan memberi Bleed.",
+    "effect": "Kristal darah menandai musuh untuk bonus Critical dan memberi Bleed. Pendarahan berskala % Max HP (sangat kuat melawan musuh berdarah tinggi seperti Tanker, Dreadnought & Revenant).",
     "priority": 3,
     "icd": 4.8,
     "type": "bleed_on_move",
     "duration": 6,
     "dmgPerTile": 43,
-    "color": "#06b6d4"
+    "color": "#06b6d4",
+    "bleedMaxHpPct": 0.032,
+    "bleedStaticMaxHpPct": 0.025
   },
   "crystal+radiation": {
     "name": "Cherenkov Glow",
@@ -2148,7 +2192,7 @@
     "color": "#fde047",
     "name": "Exorcism",
     "role": "Silence / Burst",
-    "effect": "Membungkam skill pasif musuh (mencegah Splitter membelah & Summoner memanggil minion)."
+    "effect": "Membungkam skill pasif musuh (mencegah Splitter membelah & Summoner memanggil minion) (melucuti pasif Evasive, Provoker, Temporal & Revenant)."
   },
   "light+physical": {
     "name": "Radiant Strike",
@@ -2213,14 +2257,16 @@
   "blood+light": {
     "name": "Searing Purification",
     "role": "Burst / Anti-Heal",
-    "effect": "Cahaya membakar darah korup, memberi burst damage dan Anti-Heal.",
+    "effect": "Cahaya membakar darah korup, memberi burst damage dan Anti-Heal. +30% bonus damage ke musuh ber-HP > 300.",
     "priority": 3,
     "icd": 4.5,
     "type": "zone_antiheal",
     "dmgPerSec": 34,
     "radius": 1.6,
     "duration": 5.5,
-    "color": "#fde047"
+    "color": "#fde047",
+    "highHpThreshold": 300,
+    "highHpBonus": 0.3
   },
   "light+radiation": {
     "name": "Ultraviolet Burn",
@@ -2339,14 +2385,16 @@
   "blood+dark": {
     "name": "Vampiric Curse",
     "role": "DoT / Anti-Heal",
-    "effect": "Pendarahan gelap yang memblokir Heal dan melemahkan musuh Elite.",
+    "effect": "Pendarahan gelap yang memblokir Heal dan melemahkan musuh Elite. +30% bonus damage ke musuh ber-HP > 300.",
     "priority": 3,
     "icd": 4.5,
     "type": "zone_antiheal",
     "dmgPerSec": 34,
     "radius": 1.6,
     "duration": 5.5,
-    "color": "#6366f1"
+    "color": "#6366f1",
+    "highHpThreshold": 300,
+    "highHpBonus": 0.3
   },
   "dark+radiation": {
     "name": "Chernobyl Shadow",
@@ -2388,7 +2436,7 @@
   "gravity+soul": {
     "name": "Soul Anchor",
     "role": "Hard CC / Anti-Air",
-    "effect": "Menarik musuh Flying ke tanah, mengikat mereka, dan membungkam skill pasif.",
+    "effect": "Menarik musuh Flying ke tanah, mengikat mereka, dan membungkam skill pasif (melucuti pasif Evasive, Provoker, Temporal & Revenant).",
     "priority": 3,
     "icd": 5.5,
     "type": "silence_burst",
@@ -2399,7 +2447,7 @@
   "gravity+physical": {
     "name": "Titan Crush",
     "role": "Burst / Armor Shred",
-    "effect": "Hantaman gravitasi fisik ber-damage sangat tinggi yang menghancurkan Armor.",
+    "effect": "Hantaman gravitasi fisik ber-damage sangat tinggi yang menghancurkan Armor. Memberi +30% bonus damage ke musuh ber-HP > 300.",
     "priority": 3,
     "icd": 4,
     "type": "phys_shred_aoe",
@@ -2407,7 +2455,9 @@
     "armorShred": 37,
     "radius": 1.8,
     "duration": 6.5,
-    "color": "#7c3aed"
+    "color": "#7c3aed",
+    "highHpThreshold": 300,
+    "highHpBonus": 0.3
   },
   "arcane+gravity": {
     "name": "Astral Well",
@@ -2460,13 +2510,15 @@
   "blood+gravity": {
     "name": "Crushing Pressure",
     "role": "DoT / Anti-Fast",
-    "effect": "Tekanan gravitasi memicu Bleed berat setiap kali musuh bergerak.",
+    "effect": "Tekanan gravitasi memicu Bleed berat setiap kali musuh bergerak. Pendarahan berskala % Max HP (sangat kuat melawan musuh berdarah tinggi seperti Tanker, Dreadnought & Revenant).",
     "priority": 3,
     "icd": 4.8,
     "type": "bleed_on_move",
     "duration": 6,
     "dmgPerTile": 43,
-    "color": "#7c3aed"
+    "color": "#7c3aed",
+    "bleedMaxHpPct": 0.032,
+    "bleedStaticMaxHpPct": 0.025
   },
   "gravity+radiation": {
     "name": "Pulsar Collapse",
@@ -2565,13 +2617,15 @@
   "blood+time": {
     "name": "Accelerated Bleed",
     "role": "Burst / DoT",
-    "effect": "Memicu seluruh sisa damage pendarahan secara instan ditambah bonus burst.",
+    "effect": "Memicu seluruh sisa damage pendarahan secara instan ditambah bonus burst. Pendarahan berskala % Max HP (sangat kuat melawan musuh berdarah tinggi seperti Tanker, Dreadnought & Revenant).",
     "priority": 3,
     "icd": 4.8,
     "type": "bleed_on_move",
     "duration": 6,
     "dmgPerTile": 43,
-    "color": "#0ea5e9"
+    "color": "#0ea5e9",
+    "bleedMaxHpPct": 0.032,
+    "bleedStaticMaxHpPct": 0.025
   },
   "radiation+time": {
     "name": "Half-Life Decay",
@@ -2750,7 +2804,7 @@
   "radiation+soul": {
     "name": "Spectral Decay",
     "role": "DoT / Silence",
-    "effect": "Radiasi hantu mengikis HP menembus Armor sambil membungkam skill pasif.",
+    "effect": "Radiasi hantu mengikis HP menembus Armor sambil membungkam skill pasif (melucuti pasif Evasive, Provoker, Temporal & Revenant).",
     "priority": 3,
     "icd": 5.5,
     "type": "silence_burst",
@@ -2785,14 +2839,16 @@
   "physical+plasma": {
     "name": "Plasma Edge",
     "role": "Burst / Anti-Shield",
-    "effect": "Tebasan plasma melelehkan Shield dan Armor dalam satu serangan besar.",
+    "effect": "Tebasan plasma melelehkan Shield dan Armor dalam satu serangan besar. Memberi +30% bonus damage ke musuh ber-HP > 300.",
     "priority": 3,
     "icd": 4,
     "type": "shield_break_stun",
     "dmgMult": 2.05,
     "radius": 1.7,
     "stun": 1,
-    "color": "#f97316"
+    "color": "#f97316",
+    "highHpThreshold": 300,
+    "highHpBonus": 0.3
   },
   "physical+void": {
     "name": "Void Cleave",
@@ -2815,7 +2871,9 @@
     "color": "#ef4444",
     "name": "Hemorrhage",
     "role": "DoT / Anti-Fast",
-    "effect": "Efek Bleed yang melukai setiap langkah musuh—semakin cepat musuh berlari, semakin sakit."
+    "effect": "Efek Bleed yang melukai setiap langkah musuh—semakin cepat musuh berlari, semakin sakit. Pendarahan berskala % Max HP (sangat kuat melawan musuh berdarah tinggi seperti Tanker, Dreadnought & Revenant).",
+    "bleedMaxHpPct": 0.032,
+    "bleedStaticMaxHpPct": 0.025
   },
   "physical+radiation": {
     "name": "Irradiated Strike",
@@ -2864,7 +2922,7 @@
     "color": "#a855f7",
     "name": "Nullify",
     "role": "Debuff / Silence",
-    "effect": "Menghapus kekebalan, membungkam skill, membuka Camo, dan menjatuhkan Flying sementara."
+    "effect": "Menghapus kekebalan, membungkam skill, membuka Camo, dan menjatuhkan Flying sementara (melucuti pasif Evasive, Provoker, Temporal & Revenant)."
   },
   "arcane+blood": {
     "name": "Hemomancy",
@@ -2904,7 +2962,7 @@
   "sound+void": {
     "name": "Dead Silence",
     "role": "Silence / Hard CC",
-    "effect": "Hening total membungkam semua skill musuh di radius luas dan memicu Stun singkat.",
+    "effect": "Hening total membungkam semua skill musuh di radius luas dan memicu Stun singkat (melucuti pasif Evasive, Provoker, Temporal & Revenant).",
     "priority": 3,
     "icd": 5.5,
     "type": "silence_burst",
@@ -2915,13 +2973,15 @@
   "blood+sound": {
     "name": "Pulse Rupture",
     "role": "Burst / DoT",
-    "effect": "Getaran suara memecahkan pembuluh darah—burst damage ekstra pada target Bleed.",
+    "effect": "Getaran suara memecahkan pembuluh darah—burst damage ekstra pada target Bleed. Pendarahan berskala % Max HP (sangat kuat melawan musuh berdarah tinggi seperti Tanker, Dreadnought & Revenant).",
     "priority": 3,
     "icd": 4.8,
     "type": "bleed_on_move",
     "duration": 6,
     "dmgPerTile": 43,
-    "color": "#ec4899"
+    "color": "#ec4899",
+    "bleedMaxHpPct": 0.032,
+    "bleedStaticMaxHpPct": 0.025
   },
   "radiation+sound": {
     "name": "Geiger Shriek",
@@ -2949,14 +3009,16 @@
   "blood+plasma": {
     "name": "Cauterized Nova",
     "role": "Burst / Anti-Heal",
-    "effect": "Ledakan plasma darah memberi burst tinggi dan memblokir Heal jangka panjang.",
+    "effect": "Ledakan plasma darah memberi burst tinggi dan memblokir Heal jangka panjang. +30% bonus damage ke musuh ber-HP > 300.",
     "priority": 3,
     "icd": 4.5,
     "type": "zone_antiheal",
     "dmgPerSec": 34,
     "radius": 1.6,
     "duration": 5.5,
-    "color": "#f59e0b"
+    "color": "#f59e0b",
+    "highHpThreshold": 300,
+    "highHpBonus": 0.3
   },
   "plasma+radiation": {
     "name": "Fusion Meltdown",
@@ -2972,14 +3034,16 @@
   "blood+void": {
     "name": "Sanguine Void",
     "role": "True DMG / Anti-Heal",
-    "effect": "Menguras darah ke kehampaan dengan True Damage dan Anti-Heal panjang.",
+    "effect": "Menguras darah ke kehampaan dengan True Damage dan Anti-Heal panjang. +30% bonus damage ke musuh ber-HP > 300.",
     "priority": 3,
     "icd": 4.5,
     "type": "zone_antiheal",
     "dmgPerSec": 34,
     "radius": 1.6,
     "duration": 5.5,
-    "color": "#475569"
+    "color": "#475569",
+    "highHpThreshold": 300,
+    "highHpBonus": 0.3
   },
   "radiation+void": {
     "name": "Decay Horizon",
@@ -2996,12 +3060,14 @@
   "blood+radiation": {
     "name": "Irradiated Blood",
     "role": "DoT / Spread",
-    "effect": "Darah radioaktif memicu Bleed berat yang menular ke musuh sekitar saat mati.",
+    "effect": "Darah radioaktif memicu Bleed berat yang menular ke musuh sekitar saat mati. Pendarahan berskala % Max HP (sangat kuat melawan musuh berdarah tinggi seperti Tanker, Dreadnought & Revenant).",
     "priority": 3,
     "icd": 4.8,
     "type": "bleed_on_move",
     "duration": 6,
     "dmgPerTile": 43,
-    "color": "#dc2626"
+    "color": "#dc2626",
+    "bleedMaxHpPct": 0.032,
+    "bleedStaticMaxHpPct": 0.025
   }
 }
