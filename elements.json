@@ -1,0 +1,186 @@
+{
+  "fire": {
+    "id": "fire",
+    "name": "Fire",
+    "tier": "basic",
+    "icon": "🔥",
+    "color": "#ef4444",
+    "accent": "#fca5a5"
+  },
+  "water": {
+    "id": "water",
+    "name": "Water",
+    "tier": "basic",
+    "icon": "💧",
+    "color": "#3b82f6",
+    "accent": "#93c5fd"
+  },
+  "earth": {
+    "id": "earth",
+    "name": "Earth",
+    "tier": "basic",
+    "icon": "🪨",
+    "color": "#b45309",
+    "accent": "#fcd34d"
+  },
+  "wind": {
+    "id": "wind",
+    "name": "Wind",
+    "tier": "basic",
+    "icon": "🌪️",
+    "color": "#14b8a6",
+    "accent": "#99f6e4"
+  },
+  "thunder": {
+    "id": "thunder",
+    "name": "Thunder",
+    "tier": "basic",
+    "icon": "⚡",
+    "color": "#eab308",
+    "accent": "#fef08a"
+  },
+  "ice": {
+    "id": "ice",
+    "name": "Ice",
+    "tier": "advanced",
+    "icon": "❄️",
+    "color": "#38bdf8",
+    "accent": "#e0f2fe"
+  },
+  "metal": {
+    "id": "metal",
+    "name": "Metal",
+    "tier": "advanced",
+    "icon": "⚙️",
+    "color": "#94a3b8",
+    "accent": "#e2e8f0"
+  },
+  "plant": {
+    "id": "plant",
+    "name": "Plant",
+    "tier": "advanced",
+    "icon": "🌿",
+    "color": "#22c55e",
+    "accent": "#bbf7d0"
+  },
+  "poison": {
+    "id": "poison",
+    "name": "Poison",
+    "tier": "advanced",
+    "icon": "☠️",
+    "color": "#a855f7",
+    "accent": "#e9d5ff"
+  },
+  "crystal": {
+    "id": "crystal",
+    "name": "Crystal",
+    "tier": "advanced",
+    "icon": "💎",
+    "color": "#06b6d4",
+    "accent": "#cffafe"
+  },
+  "light": {
+    "id": "light",
+    "name": "Light",
+    "tier": "advanced",
+    "icon": "✨",
+    "color": "#fde047",
+    "accent": "#fef9c3"
+  },
+  "dark": {
+    "id": "dark",
+    "name": "Dark",
+    "tier": "advanced",
+    "icon": "🌑",
+    "color": "#6366f1",
+    "accent": "#c7d2fe"
+  },
+  "gravity": {
+    "id": "gravity",
+    "name": "Gravity",
+    "tier": "legendary",
+    "icon": "🕳️",
+    "color": "#7c3aed",
+    "accent": "#ddd6fe"
+  },
+  "time": {
+    "id": "time",
+    "name": "Time",
+    "tier": "legendary",
+    "icon": "⏳",
+    "color": "#0ea5e9",
+    "accent": "#bae6fd"
+  },
+  "space": {
+    "id": "space",
+    "name": "Space",
+    "tier": "legendary",
+    "icon": "🌌",
+    "color": "#4f46e5",
+    "accent": "#a5b4fc"
+  },
+  "soul": {
+    "id": "soul",
+    "name": "Soul",
+    "tier": "legendary",
+    "icon": "👻",
+    "color": "#2dd4bf",
+    "accent": "#ccfbf1"
+  },
+  "physical": {
+    "id": "physical",
+    "name": "Physical",
+    "tier": "legendary",
+    "icon": "⚔️",
+    "color": "#f97316",
+    "accent": "#fed7aa"
+  },
+  "arcane": {
+    "id": "arcane",
+    "name": "Arcane",
+    "tier": "legendary",
+    "icon": "🔮",
+    "color": "#d946ef",
+    "accent": "#f5d0fe"
+  },
+  "sound": {
+    "id": "sound",
+    "name": "Sound",
+    "tier": "legendary",
+    "icon": "🎵",
+    "color": "#ec4899",
+    "accent": "#fbcfe8"
+  },
+  "plasma": {
+    "id": "plasma",
+    "name": "Plasma",
+    "tier": "legendary",
+    "icon": "☀️",
+    "color": "#f59e0b",
+    "accent": "#fef3c7"
+  },
+  "void": {
+    "id": "void",
+    "name": "Void",
+    "tier": "legendary",
+    "icon": "⚫",
+    "color": "#475569",
+    "accent": "#cbd5e1"
+  },
+  "blood": {
+    "id": "blood",
+    "name": "Blood",
+    "tier": "legendary",
+    "icon": "🩸",
+    "color": "#dc2626",
+    "accent": "#fecaca"
+  },
+  "radiation": {
+    "id": "radiation",
+    "name": "Radiation",
+    "tier": "legendary",
+    "icon": "☢️",
+    "color": "#84cc16",
+    "accent": "#ecfccb"
+  }
+}
