@@ -1,0 +1,255 @@
+[
+  {
+    "id": "normal",
+    "name": "Scout",
+    "category": "Dasar",
+    "hp": 110,
+    "speed": 1.48,
+    "armor": 4,
+    "shield": 0,
+    "traits": [
+      "Darat"
+    ],
+    "counter": "Semua tower efektif."
+  },
+  {
+    "id": "fast",
+    "name": "Sprinter",
+    "category": "Cepat",
+    "hp": 76,
+    "speed": 2.65,
+    "armor": 0,
+    "shield": 0,
+    "traits": [
+      "Sangat Cepat"
+    ],
+    "counter": "Gunakan Rapid Striker, Slow (Mud Bog/Freeze), atau Hemorrhage (Blood+Physical)."
+  },
+  {
+    "id": "heavy",
+    "name": "Juggernaut",
+    "category": "Tank",
+    "hp": 360,
+    "speed": 0.86,
+    "armor": 26,
+    "shield": 0,
+    "traits": [
+      "HP Besar",
+      "Armor"
+    ],
+    "counter": "Gunakan Heavy Colossus, Armor Shred (Molten Armor), atau True Damage."
+  },
+  {
+    "id": "flying",
+    "name": "Sky Wraith",
+    "category": "Udara",
+    "hp": 135,
+    "speed": 1.82,
+    "armor": 8,
+    "shield": 35,
+    "traits": [
+      "✈️ Flying (Kebal Tower Darat)",
+      "🛡️ Shield"
+    ],
+    "counter": "Hanya bisa diserang tower Anti-Air (Marksman, Rapid, Chain, Piercer, Line, Support) atau jatuhkan ke darat dengan reaksi Grounded / Meteor Impact."
+  },
+  {
+    "id": "sky_fortress",
+    "name": "Sky Fortress",
+    "category": "Udara Elite",
+    "hp": 420,
+    "speed": 1.05,
+    "armor": 38,
+    "shield": 190,
+    "traits": [
+      "✈️ Flying",
+      "⚙️ Mechanical",
+      "🛡️ Shield",
+      "Armor Tinggi"
+    ],
+    "counter": "Wajib Anti-Air + jatuhkan dengan Grounded/Meteor Impact, lalu hancurkan Shield dengan Overload atau Short Circuit."
+  },
+  {
+    "id": "armored",
+    "name": "Ironclad",
+    "category": "Armor",
+    "hp": 250,
+    "speed": 1.1,
+    "armor": 58,
+    "shield": 0,
+    "traits": [
+      "⚙️ Armor Sangat Tinggi"
+    ],
+    "counter": "Damage biasa berkurang drastis. Gunakan Heavy Colossus, Molten Armor, Superconduct, atau True Damage."
+  },
+  {
+    "id": "shielded",
+    "name": "Aegis Unit",
+    "category": "Perisai",
+    "hp": 165,
+    "speed": 1.32,
+    "armor": 10,
+    "shield": 185,
+    "traits": [
+      "🛡️ Shield Tebal"
+    ],
+    "counter": "Hancurkan Shield instan dengan Overload (Fire+Thunder), Eclipse, EMP Meltdown, atau serang cepat dengan Rapid Striker."
+  },
+  {
+    "id": "aegis_titan",
+    "name": "Aegis Titan",
+    "category": "Perisai Elite",
+    "hp": 490,
+    "speed": 0.92,
+    "armor": 32,
+    "shield": 380,
+    "traits": [
+      "🛡️ Shield Beregenerasi",
+      "Armor"
+    ],
+    "counter": "Shield terus pulih tiap detik! Gunakan Overload, Eclipse, Anti-Heal (Toxic Thorns), atau Silence (Exorcism/EMP)."
+  },
+  {
+    "id": "camo",
+    "name": "Phantom",
+    "category": "Siluman",
+    "hp": 125,
+    "speed": 1.92,
+    "armor": 0,
+    "shield": 30,
+    "traits": [
+      "👻 Camo / Tak Terlihat"
+    ],
+    "counter": "Tidak bisa ditarget tower biasa! Gunakan tower Deteksi Camo (Trapper, Aura Totem, Line Emitter, Support Beacon) atau buka dengan reaksi Prism Flare / Scalding Steam / Sonic Shatter."
+  },
+  {
+    "id": "phantom_blade",
+    "name": "Phantom Assassin",
+    "category": "Siluman Elite",
+    "hp": 220,
+    "speed": 2.35,
+    "armor": 10,
+    "shield": 85,
+    "traits": [
+      "👻 Camo",
+      "Sangat Cepat",
+      "🛡️ Shield"
+    ],
+    "counter": "Wajib Deteksi Camo / Prism Flare + Root/Freeze agar tidak lolos cepat."
+  },
+  {
+    "id": "regenerator",
+    "name": "Trollkin",
+    "category": "Regenerasi",
+    "hp": 260,
+    "speed": 1.15,
+    "armor": 12,
+    "shield": 0,
+    "traits": [
+      "💚 Regenerasi HP"
+    ],
+    "counter": "Hentikan regenerasi dengan Toxic Thorns (Anti-Heal) atau balikkan menjadi damage dengan Blight (Dark+Poison)."
+  },
+  {
+    "id": "healer",
+    "name": "Cleric",
+    "category": "Support Musuh",
+    "hp": 200,
+    "speed": 1.25,
+    "armor": 10,
+    "shield": 70,
+    "traits": [
+      "💚 Heal Area",
+      "Speed Buff"
+    ],
+    "counter": "Bungkam dengan Silence (Exorcism/EMP), hapus buff dengan Eclipse, atau gunakan Blight (Reverse Heal)."
+  },
+  {
+    "id": "splitter",
+    "name": "Hydra Slime",
+    "category": "Pembelah",
+    "hp": 220,
+    "speed": 1.2,
+    "armor": 6,
+    "shield": 0,
+    "traits": [
+      "🧬 Membelah jadi 2 Spawnling saat mati"
+    ],
+    "counter": "Bungkam dengan Silence (Exorcism/Nullify) sebelum mati agar tidak membelah, atau sapu dengan Area Mortar."
+  },
+  {
+    "id": "summoner",
+    "name": "Necrolord",
+    "category": "Pemanggil",
+    "hp": 280,
+    "speed": 1.02,
+    "armor": 14,
+    "shield": 90,
+    "traits": [
+      "🔮 Memanggil Minion berkala"
+    ],
+    "counter": "Prioritaskan Silence (Exorcism/EMP) atau burst cepat sebelum membanjiri jalur."
+  },
+  {
+    "id": "mechanical",
+    "name": "Automaton",
+    "category": "Mekanis",
+    "hp": 330,
+    "speed": 1.15,
+    "armor": 46,
+    "shield": 110,
+    "traits": [
+      "⚙️ Mechanical",
+      "Armor",
+      "🛡️ Shield"
+    ],
+    "counter": "Sangat lemah terhadap Short Circuit (Metal+Thunder) dan EMP Meltdown (Metal+Plasma)."
+  },
+  {
+    "id": "elemental_lord",
+    "name": "Elemental Archon",
+    "category": "Afinitas Elemen",
+    "hp": 620,
+    "speed": 1.3,
+    "armor": 36,
+    "shield": 240,
+    "traits": [
+      "⚡ Selalu Kebal 1 Elemen",
+      "💚 Regen",
+      "🛡️ Shield"
+    ],
+    "counter": "Perhatikan ikon elemen di samping tubuhnya—ia KEBAL 100% dari elemen yang sama! Serang dengan elemen lain atau lucuti dengan Nullify (Arcane+Void)."
+  },
+  {
+    "id": "elite",
+    "name": "Vanguard",
+    "category": "Elite",
+    "hp": 680,
+    "speed": 1.25,
+    "armor": 38,
+    "shield": 240,
+    "traits": [
+      "⭐ Elite",
+      "Armor",
+      "🛡️ Shield",
+      "💚 Regen"
+    ],
+    "counter": "Kombinasikan Armor Shred, Anti-Heal, dan Burst reaksi (Thermal Shock / Shatter / Supernova)."
+  },
+  {
+    "id": "boss",
+    "name": "Overlord",
+    "category": "BOSS",
+    "hp": 3200,
+    "speed": 0.74,
+    "armor": 52,
+    "shield": 720,
+    "traits": [
+      "👑 BOSS",
+      "⚡ Kebal 1 Elemen",
+      "🛡️ Shield Regen",
+      "Kebal Pushback"
+    ],
+    "counter": "Kebal Pushback & CC berat dikurangi. Gunakan Annihilation (Light+Void), Nullify, Armor Shred, dan combo multi-elemen!"
+  }
+]
